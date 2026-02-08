@@ -1,0 +1,5 @@
+{
+  "name": "Bank Quotation Standardizer",
+  "description": "A professional quotation management tool for bank certificates of deposit (CDs), featuring intelligent text parsing, fuzzy bank matching, and visual image generation.",
+  "requestFramePermissions": []
+}
